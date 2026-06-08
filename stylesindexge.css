@@ -1,0 +1,75 @@
+/* Estilos generales */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #FCBBF4;
+    color: #440E03;
+}
+
+/* Encabezado */
+
+header{
+    background-color: #6a0dad;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Menú de navegaciòn */
+
+nav ul{
+    list-style: none;
+    padding: 0;
+}
+
+/* Elementos del menú */
+
+nav ul li{
+    display: inline;
+    margin: 0 15px;
+}
+
+/* Enlaces del menú */
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Efecto hover */
+
+nav ul li a:hover{
+    color: #ffd700;
+}
+
+/* Secciones */
+
+section{
+    padding: 30px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* Títulos */
+
+h1, h2{
+    text-align: center;
+}
+
+/* Lista ordenada */
+
+ol{
+    padding-left: 40px;
+}
+
+/* Footer */
+
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,86 @@
+/* Estilos generales */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 0;
+    background-color: #FCBBF4;
+    color: #440E03;
+}
+
+/* Encabezado principal */
+h1{ 
+    text-align: center; 
+    background-color: #6a0dad;
+    color: white; 
+    padding: 20px 10px; 
+    margin:0; 
+}
+
+/* Imagen del logotipo */
+img { 
+    display: block;
+    margin: 20px auto 10px;
+}
+
+/* Eslogan */
+h3{ 
+    font-style: italic; 
+    margin-bottom: 30px; 
+    text-align: center; 
+    color: #6a0dad;
+}
+
+/* Línea divisora */
+hr{ 
+    height: 2px; 
+    border: none; 
+    background-color: #6a0dad; 
+    margin: 30px auto;
+    max-width: 800px;
+}
+
+/* Secciones principales */
+section { 
+    padding: 30px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+    max-width: 800px; 
+    margin: 0 auto 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Subtítulos */
+h2 {
+    color: #6a0dad;
+    padding-left: 10px; 
+    border-left: 6px solid #FCBBF4;
+    margin-top: 0;
+}
+
+/* Párrafos*/
+p{ 
+    font-size: 16px; 
+    line-height: 1.6;
+}
+
+/* Lista de valores */
+ul{ 
+    padding-left: 20px;
+} 
+
+li{ 
+    margin-bottom: 10px;
+}
+
+li strong {
+    color: #6a0dad;
+}
+
+/* Pie de pagina */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 30px;
+}
